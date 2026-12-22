@@ -1,0 +1,1367 @@
+{
+  "units": {
+    "U0001": {
+      "blood_group": "O+",
+      "collection_date": "2026-11-18",
+      "expiry_date": "2026-12-23",
+      "location": "Fridge A",
+      "status": "Issued",
+      "donation_id": "DN001",
+      "issued_to": "R010",
+      "reserved_for": null
+    },
+    "U0002": {
+      "blood_group": "O+",
+      "collection_date": "2026-11-18",
+      "expiry_date": "2026-12-23",
+      "location": "Fridge A",
+      "status": "Reserved",
+      "donation_id": "DN001",
+      "reserved_for": "R002"
+    },
+    "U0003": {
+      "blood_group": "A+",
+      "collection_date": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN002"
+    },
+    "U0004": {
+      "blood_group": "A+",
+      "collection_date": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN002"
+    },
+    "U0005": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-19",
+      "expiry_date": "2027-01-23",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN003"
+    },
+    "U0006": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-19",
+      "expiry_date": "2027-01-23",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN003"
+    },
+    "U0007": {
+      "blood_group": "A+",
+      "collection_date": "2026-11-07",
+      "expiry_date": "2026-12-12",
+      "location": "Fridge B",
+      "status": "Issued",
+      "donation_id": "DN004",
+      "issued_to": "R012",
+      "reserved_for": null
+    },
+    "U0008": {
+      "blood_group": "A+",
+      "collection_date": "2026-11-07",
+      "expiry_date": "2026-12-12",
+      "location": "Cold Room 1",
+      "status": "Issued",
+      "donation_id": "DN004",
+      "issued_to": "R012",
+      "reserved_for": null
+    },
+    "U0009": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-31",
+      "expiry_date": "2026-12-05",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN005"
+    },
+    "U0010": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-31",
+      "expiry_date": "2026-12-05",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN005"
+    },
+    "U0011": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-28",
+      "expiry_date": "2026-12-02",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN006"
+    },
+    "U0012": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-28",
+      "expiry_date": "2026-12-02",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN006"
+    },
+    "U0013": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-28",
+      "expiry_date": "2026-12-02",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN006"
+    },
+    "U0014": {
+      "blood_group": "B+",
+      "collection_date": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "location": "Fridge B",
+      "status": "Issued",
+      "donation_id": "DN007",
+      "issued_to": "R005",
+      "reserved_for": null
+    },
+    "U0015": {
+      "blood_group": "B+",
+      "collection_date": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "location": "Fridge B",
+      "status": "Issued",
+      "donation_id": "DN007",
+      "issued_to": "R008",
+      "reserved_for": null
+    },
+    "U0016": {
+      "blood_group": "AB+",
+      "collection_date": "2026-10-27",
+      "expiry_date": "2026-12-01",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN008"
+    },
+    "U0017": {
+      "blood_group": "A+",
+      "collection_date": "2026-12-06",
+      "expiry_date": "2027-01-10",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN009"
+    },
+    "U0018": {
+      "blood_group": "A+",
+      "collection_date": "2026-12-06",
+      "expiry_date": "2027-01-10",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN009"
+    },
+    "U0019": {
+      "blood_group": "B+",
+      "collection_date": "2026-12-19",
+      "expiry_date": "2027-01-23",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN010"
+    },
+    "U0020": {
+      "blood_group": "B+",
+      "collection_date": "2026-12-19",
+      "expiry_date": "2027-01-23",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN010"
+    },
+    "U0021": {
+      "blood_group": "B+",
+      "collection_date": "2026-12-19",
+      "expiry_date": "2027-01-23",
+      "location": "Cold Room 1",
+      "status": "Available",
+      "donation_id": "DN010"
+    },
+    "U0022": {
+      "blood_group": "AB+",
+      "collection_date": "2026-12-07",
+      "expiry_date": "2027-01-11",
+      "location": "Cold Room 1",
+      "status": "Issued",
+      "donation_id": "DN011",
+      "issued_to": "R006",
+      "reserved_for": null
+    },
+    "U0023": {
+      "blood_group": "A-",
+      "collection_date": "2026-12-17",
+      "expiry_date": "2027-01-21",
+      "location": "Cold Room 1",
+      "status": "Available",
+      "donation_id": "DN012"
+    },
+    "U0024": {
+      "blood_group": "A+",
+      "collection_date": "2026-11-13",
+      "expiry_date": "2026-12-18",
+      "location": "Fridge B",
+      "status": "Issued",
+      "donation_id": "DN013",
+      "issued_to": "R007",
+      "reserved_for": null
+    },
+    "U0025": {
+      "blood_group": "O+",
+      "collection_date": "2026-11-06",
+      "expiry_date": "2026-12-11",
+      "location": "Fridge B",
+      "status": "Issued",
+      "donation_id": "DN014",
+      "issued_to": "R011",
+      "reserved_for": null
+    },
+    "U0026": {
+      "blood_group": "O+",
+      "collection_date": "2026-11-06",
+      "expiry_date": "2026-12-11",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN014"
+    },
+    "U0027": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-29",
+      "expiry_date": "2026-12-03",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN015"
+    },
+    "U0028": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-29",
+      "expiry_date": "2026-12-03",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN015"
+    },
+    "U0029": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-29",
+      "expiry_date": "2026-12-03",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN015"
+    },
+    "U0030": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-13",
+      "expiry_date": "2026-11-17",
+      "location": "Cold Room 1",
+      "status": "Issued",
+      "donation_id": "DN016",
+      "issued_to": "R004",
+      "reserved_for": null
+    },
+    "U0031": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-13",
+      "expiry_date": "2026-11-17",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN016"
+    },
+    "U0032": {
+      "blood_group": "O+",
+      "collection_date": "2026-10-13",
+      "expiry_date": "2026-11-17",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN016"
+    },
+    "U0033": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-19",
+      "expiry_date": "2027-01-23",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN017"
+    },
+    "U0034": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-29",
+      "expiry_date": "2026-12-03",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN018"
+    },
+    "U0035": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-29",
+      "expiry_date": "2026-12-03",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN018"
+    },
+    "U0036": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-29",
+      "expiry_date": "2027-01-03",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN019"
+    },
+    "U0037": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-29",
+      "expiry_date": "2027-01-03",
+      "location": "Cold Room 1",
+      "status": "Available",
+      "donation_id": "DN019"
+    },
+    "U0038": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-29",
+      "expiry_date": "2027-01-03",
+      "location": "Cold Room 1",
+      "status": "Available",
+      "donation_id": "DN019"
+    },
+    "U0039": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-16",
+      "expiry_date": "2026-11-20",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN020"
+    },
+    "U0040": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-16",
+      "expiry_date": "2026-11-20",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN020"
+    },
+    "U0041": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-16",
+      "expiry_date": "2026-11-20",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN020"
+    },
+    "U0042": {
+      "blood_group": "B+",
+      "collection_date": "2026-11-20",
+      "expiry_date": "2026-12-25",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN021"
+    },
+    "U0043": {
+      "blood_group": "B+",
+      "collection_date": "2026-11-20",
+      "expiry_date": "2026-12-25",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN021"
+    },
+    "U0044": {
+      "blood_group": "A+",
+      "collection_date": "2026-12-02",
+      "expiry_date": "2027-01-06",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN022"
+    },
+    "U0045": {
+      "blood_group": "A+",
+      "collection_date": "2026-12-02",
+      "expiry_date": "2027-01-06",
+      "location": "Cold Room 1",
+      "status": "Available",
+      "donation_id": "DN022"
+    },
+    "U0046": {
+      "blood_group": "A+",
+      "collection_date": "2026-12-02",
+      "expiry_date": "2027-01-06",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN022"
+    },
+    "U0047": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-16",
+      "expiry_date": "2026-12-21",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN023"
+    },
+    "U0048": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-16",
+      "expiry_date": "2026-12-21",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN023"
+    },
+    "U0049": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-24",
+      "expiry_date": "2026-11-28",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN024"
+    },
+    "U0050": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-24",
+      "expiry_date": "2026-11-28",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN024"
+    },
+    "U0051": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-24",
+      "expiry_date": "2026-11-28",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN024"
+    },
+    "U0052": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-01",
+      "expiry_date": "2027-01-05",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN025"
+    },
+    "U0053": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-01",
+      "expiry_date": "2027-01-05",
+      "location": "Fridge A",
+      "status": "Available",
+      "donation_id": "DN025"
+    },
+    "U0054": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-01",
+      "expiry_date": "2027-01-05",
+      "location": "Fridge B",
+      "status": "Available",
+      "donation_id": "DN025"
+    },
+    "U0055": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-16",
+      "expiry_date": "2026-11-20",
+      "location": "Fridge B",
+      "status": "Expired",
+      "donation_id": "DN026"
+    },
+    "U0056": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-16",
+      "expiry_date": "2026-11-20",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN026"
+    },
+    "U0057": {
+      "blood_group": "A-",
+      "collection_date": "2026-10-16",
+      "expiry_date": "2026-11-20",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN026"
+    },
+    "U0058": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-13",
+      "expiry_date": "2026-12-18",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN027"
+    },
+    "U0059": {
+      "blood_group": "A-",
+      "collection_date": "2026-11-13",
+      "expiry_date": "2026-12-18",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN027"
+    },
+    "U0060": {
+      "blood_group": "O+",
+      "collection_date": "2026-12-09",
+      "expiry_date": "2027-01-13",
+      "location": "Cold Room 1",
+      "status": "Available",
+      "donation_id": "DN028"
+    },
+    "U0061": {
+      "blood_group": "A+",
+      "collection_date": "2026-10-08",
+      "expiry_date": "2026-11-12",
+      "location": "Cold Room 1",
+      "status": "Issued",
+      "donation_id": "DN029",
+      "issued_to": "R003",
+      "reserved_for": null
+    },
+    "U0062": {
+      "blood_group": "A+",
+      "collection_date": "2026-10-08",
+      "expiry_date": "2026-11-12",
+      "location": "Fridge A",
+      "status": "Issued",
+      "donation_id": "DN029",
+      "issued_to": "R009",
+      "reserved_for": null
+    },
+    "U0063": {
+      "blood_group": "AB+",
+      "collection_date": "2026-10-14",
+      "expiry_date": "2026-11-18",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN030"
+    },
+    "U0064": {
+      "blood_group": "AB+",
+      "collection_date": "2026-10-14",
+      "expiry_date": "2026-11-18",
+      "location": "Cold Room 1",
+      "status": "Expired",
+      "donation_id": "DN030"
+    },
+    "U0065": {
+      "blood_group": "AB+",
+      "collection_date": "2026-10-14",
+      "expiry_date": "2026-11-18",
+      "location": "Fridge A",
+      "status": "Expired",
+      "donation_id": "DN030"
+    }
+  },
+  "appointments": {
+    "AP001": {
+      "donor_id": "D003",
+      "date": "2026-11-18",
+      "time": "14:00",
+      "status": "Completed"
+    },
+    "AP002": {
+      "donor_id": "D014",
+      "date": "2026-11-19",
+      "time": "09:00",
+      "status": "Completed"
+    },
+    "AP003": {
+      "donor_id": "D004",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP004": {
+      "donor_id": "D010",
+      "date": "2026-11-07",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP005": {
+      "donor_id": "D001",
+      "date": "2026-10-31",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP006": {
+      "donor_id": "D008",
+      "date": "2026-10-28",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP007": {
+      "donor_id": "D011",
+      "date": "2026-11-19",
+      "time": "09:00",
+      "status": "Completed"
+    },
+    "AP008": {
+      "donor_id": "D012",
+      "date": "2026-10-27",
+      "time": "11:30",
+      "status": "Completed"
+    },
+    "AP009": {
+      "donor_id": "D005",
+      "date": "2026-12-06",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP010": {
+      "donor_id": "D015",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "status": "Completed"
+    },
+    "AP011": {
+      "donor_id": "D012",
+      "date": "2026-12-07",
+      "time": "09:00",
+      "status": "Completed"
+    },
+    "AP012": {
+      "donor_id": "D002",
+      "date": "2026-12-17",
+      "time": "11:30",
+      "status": "Completed"
+    },
+    "AP013": {
+      "donor_id": "D010",
+      "date": "2026-11-13",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP014": {
+      "donor_id": "D003",
+      "date": "2026-11-06",
+      "time": "10:00",
+      "status": "Completed"
+    },
+    "AP015": {
+      "donor_id": "D013",
+      "date": "2026-10-29",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP016": {
+      "donor_id": "D001",
+      "date": "2026-10-13",
+      "time": "10:00",
+      "status": "Completed"
+    },
+    "AP017": {
+      "donor_id": "D004",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP018": {
+      "donor_id": "D008",
+      "date": "2026-10-29",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP019": {
+      "donor_id": "D002",
+      "date": "2026-11-29",
+      "time": "11:30",
+      "status": "Completed"
+    },
+    "AP020": {
+      "donor_id": "D006",
+      "date": "2026-10-16",
+      "time": "09:00",
+      "status": "Completed"
+    },
+    "AP021": {
+      "donor_id": "D011",
+      "date": "2026-11-20",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP022": {
+      "donor_id": "D014",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "status": "Completed"
+    },
+    "AP023": {
+      "donor_id": "D009",
+      "date": "2026-11-16",
+      "time": "11:30",
+      "status": "Completed"
+    },
+    "AP024": {
+      "donor_id": "D008",
+      "date": "2026-10-24",
+      "time": "11:30",
+      "status": "Completed"
+    },
+    "AP025": {
+      "donor_id": "D004",
+      "date": "2026-12-01",
+      "time": "09:00",
+      "status": "Completed"
+    },
+    "AP026": {
+      "donor_id": "D006",
+      "date": "2026-10-16",
+      "time": "10:00",
+      "status": "Completed"
+    },
+    "AP027": {
+      "donor_id": "D002",
+      "date": "2026-11-13",
+      "time": "11:30",
+      "status": "Completed"
+    },
+    "AP028": {
+      "donor_id": "D003",
+      "date": "2026-12-09",
+      "time": "10:00",
+      "status": "Completed"
+    },
+    "AP029": {
+      "donor_id": "D014",
+      "date": "2026-10-08",
+      "time": "14:00",
+      "status": "Completed"
+    },
+    "AP030": {
+      "donor_id": "D007",
+      "date": "2026-10-14",
+      "time": "15:30",
+      "status": "Completed"
+    },
+    "AP031": {
+      "donor_id": "D002",
+      "date": "2026-12-07",
+      "time": "09:00",
+      "status": "Cancelled"
+    },
+    "AP032": {
+      "donor_id": "D012",
+      "date": "2026-10-29",
+      "time": "10:00",
+      "status": "Cancelled"
+    },
+    "AP033": {
+      "donor_id": "D009",
+      "date": "2026-11-14",
+      "time": "10:00",
+      "status": "Cancelled"
+    },
+    "AP034": {
+      "donor_id": "D001",
+      "date": "2026-09-14",
+      "time": "14:00",
+      "status": "Cancelled"
+    },
+    "AP035": {
+      "donor_id": "D011",
+      "date": "2026-09-08",
+      "time": "09:00",
+      "status": "Cancelled"
+    },
+    "AP036": {
+      "donor_id": "D003",
+      "date": "2026-12-27",
+      "time": "11:00",
+      "status": "Scheduled"
+    },
+    "AP037": {
+      "donor_id": "D009",
+      "date": "2026-12-27",
+      "time": "11:00",
+      "status": "Scheduled"
+    },
+    "AP038": {
+      "donor_id": "D003",
+      "date": "2026-12-29",
+      "time": "09:30",
+      "status": "Scheduled"
+    },
+    "AP039": {
+      "donor_id": "D012",
+      "date": "2027-01-02",
+      "time": "09:30",
+      "status": "Scheduled"
+    }
+  },
+  "donations": {
+    "DN001": {
+      "donor_id": "D003",
+      "collection_date": "2026-11-18",
+      "blood_group": "O+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0001",
+        "U0002"
+      ],
+      "appointment_id": "AP001"
+    },
+    "DN002": {
+      "donor_id": "D014",
+      "collection_date": "2026-11-19",
+      "blood_group": "A+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0003",
+        "U0004"
+      ],
+      "appointment_id": "AP002"
+    },
+    "DN003": {
+      "donor_id": "D004",
+      "collection_date": "2026-12-19",
+      "blood_group": "O+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0005",
+        "U0006"
+      ],
+      "appointment_id": "AP003"
+    },
+    "DN004": {
+      "donor_id": "D010",
+      "collection_date": "2026-11-07",
+      "blood_group": "A+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0007",
+        "U0008"
+      ],
+      "appointment_id": "AP004"
+    },
+    "DN005": {
+      "donor_id": "D001",
+      "collection_date": "2026-10-31",
+      "blood_group": "O+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0009",
+        "U0010"
+      ],
+      "appointment_id": "AP005"
+    },
+    "DN006": {
+      "donor_id": "D008",
+      "collection_date": "2026-10-28",
+      "blood_group": "A-",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0011",
+        "U0012",
+        "U0013"
+      ],
+      "appointment_id": "AP006"
+    },
+    "DN007": {
+      "donor_id": "D011",
+      "collection_date": "2026-11-19",
+      "blood_group": "B+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0014",
+        "U0015"
+      ],
+      "appointment_id": "AP007"
+    },
+    "DN008": {
+      "donor_id": "D012",
+      "collection_date": "2026-10-27",
+      "blood_group": "AB+",
+      "units_collected": 1,
+      "unit_ids": [
+        "U0016"
+      ],
+      "appointment_id": "AP008"
+    },
+    "DN009": {
+      "donor_id": "D005",
+      "collection_date": "2026-12-06",
+      "blood_group": "A+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0017",
+        "U0018"
+      ],
+      "appointment_id": "AP009"
+    },
+    "DN010": {
+      "donor_id": "D015",
+      "collection_date": "2026-12-19",
+      "blood_group": "B+",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0019",
+        "U0020",
+        "U0021"
+      ],
+      "appointment_id": "AP010"
+    },
+    "DN011": {
+      "donor_id": "D012",
+      "collection_date": "2026-12-07",
+      "blood_group": "AB+",
+      "units_collected": 1,
+      "unit_ids": [
+        "U0022"
+      ],
+      "appointment_id": "AP011"
+    },
+    "DN012": {
+      "donor_id": "D002",
+      "collection_date": "2026-12-17",
+      "blood_group": "A-",
+      "units_collected": 1,
+      "unit_ids": [
+        "U0023"
+      ],
+      "appointment_id": "AP012"
+    },
+    "DN013": {
+      "donor_id": "D010",
+      "collection_date": "2026-11-13",
+      "blood_group": "A+",
+      "units_collected": 1,
+      "unit_ids": [
+        "U0024"
+      ],
+      "appointment_id": "AP013"
+    },
+    "DN014": {
+      "donor_id": "D003",
+      "collection_date": "2026-11-06",
+      "blood_group": "O+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0025",
+        "U0026"
+      ],
+      "appointment_id": "AP014"
+    },
+    "DN015": {
+      "donor_id": "D013",
+      "collection_date": "2026-10-29",
+      "blood_group": "O+",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0027",
+        "U0028",
+        "U0029"
+      ],
+      "appointment_id": "AP015"
+    },
+    "DN016": {
+      "donor_id": "D001",
+      "collection_date": "2026-10-13",
+      "blood_group": "O+",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0030",
+        "U0031",
+        "U0032"
+      ],
+      "appointment_id": "AP016"
+    },
+    "DN017": {
+      "donor_id": "D004",
+      "collection_date": "2026-12-19",
+      "blood_group": "O+",
+      "units_collected": 1,
+      "unit_ids": [
+        "U0033"
+      ],
+      "appointment_id": "AP017"
+    },
+    "DN018": {
+      "donor_id": "D008",
+      "collection_date": "2026-10-29",
+      "blood_group": "A-",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0034",
+        "U0035"
+      ],
+      "appointment_id": "AP018"
+    },
+    "DN019": {
+      "donor_id": "D002",
+      "collection_date": "2026-11-29",
+      "blood_group": "A-",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0036",
+        "U0037",
+        "U0038"
+      ],
+      "appointment_id": "AP019"
+    },
+    "DN020": {
+      "donor_id": "D006",
+      "collection_date": "2026-10-16",
+      "blood_group": "A-",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0039",
+        "U0040",
+        "U0041"
+      ],
+      "appointment_id": "AP020"
+    },
+    "DN021": {
+      "donor_id": "D011",
+      "collection_date": "2026-11-20",
+      "blood_group": "B+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0042",
+        "U0043"
+      ],
+      "appointment_id": "AP021"
+    },
+    "DN022": {
+      "donor_id": "D014",
+      "collection_date": "2026-12-02",
+      "blood_group": "A+",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0044",
+        "U0045",
+        "U0046"
+      ],
+      "appointment_id": "AP022"
+    },
+    "DN023": {
+      "donor_id": "D009",
+      "collection_date": "2026-11-16",
+      "blood_group": "A-",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0047",
+        "U0048"
+      ],
+      "appointment_id": "AP023"
+    },
+    "DN024": {
+      "donor_id": "D008",
+      "collection_date": "2026-10-24",
+      "blood_group": "A-",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0049",
+        "U0050",
+        "U0051"
+      ],
+      "appointment_id": "AP024"
+    },
+    "DN025": {
+      "donor_id": "D004",
+      "collection_date": "2026-12-01",
+      "blood_group": "O+",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0052",
+        "U0053",
+        "U0054"
+      ],
+      "appointment_id": "AP025"
+    },
+    "DN026": {
+      "donor_id": "D006",
+      "collection_date": "2026-10-16",
+      "blood_group": "A-",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0055",
+        "U0056",
+        "U0057"
+      ],
+      "appointment_id": "AP026"
+    },
+    "DN027": {
+      "donor_id": "D002",
+      "collection_date": "2026-11-13",
+      "blood_group": "A-",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0058",
+        "U0059"
+      ],
+      "appointment_id": "AP027"
+    },
+    "DN028": {
+      "donor_id": "D003",
+      "collection_date": "2026-12-09",
+      "blood_group": "O+",
+      "units_collected": 1,
+      "unit_ids": [
+        "U0060"
+      ],
+      "appointment_id": "AP028"
+    },
+    "DN029": {
+      "donor_id": "D014",
+      "collection_date": "2026-10-08",
+      "blood_group": "A+",
+      "units_collected": 2,
+      "unit_ids": [
+        "U0061",
+        "U0062"
+      ],
+      "appointment_id": "AP029"
+    },
+    "DN030": {
+      "donor_id": "D007",
+      "collection_date": "2026-10-14",
+      "blood_group": "AB+",
+      "units_collected": 3,
+      "unit_ids": [
+        "U0063",
+        "U0064",
+        "U0065"
+      ],
+      "appointment_id": "AP030"
+    }
+  },
+  "requests": {
+    "R001": {
+      "hospital_id": "H005",
+      "blood_group": "AB-",
+      "units_requested": 4,
+      "request_date": "2026-11-29",
+      "priority": "Emergency",
+      "issued_units": 0,
+      "reserved_unit_ids": [],
+      "issue_ids": []
+    },
+    "R002": {
+      "hospital_id": "H002",
+      "blood_group": "O+",
+      "units_requested": 1,
+      "request_date": "2026-12-10",
+      "priority": "Urgent",
+      "issued_units": 0,
+      "reserved_unit_ids": [
+        "U0002"
+      ],
+      "issue_ids": []
+    },
+    "R003": {
+      "hospital_id": "H005",
+      "blood_group": "A+",
+      "units_requested": 1,
+      "request_date": "2026-10-26",
+      "priority": "Routine",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS001"
+      ]
+    },
+    "R004": {
+      "hospital_id": "H005",
+      "blood_group": "O+",
+      "units_requested": 1,
+      "request_date": "2026-10-29",
+      "priority": "Urgent",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS002"
+      ]
+    },
+    "R005": {
+      "hospital_id": "H001",
+      "blood_group": "B+",
+      "units_requested": 2,
+      "request_date": "2026-11-17",
+      "priority": "Routine",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS004"
+      ]
+    },
+    "R006": {
+      "hospital_id": "H005",
+      "blood_group": "AB+",
+      "units_requested": 2,
+      "request_date": "2026-12-15",
+      "priority": "Urgent",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS009"
+      ]
+    },
+    "R007": {
+      "hospital_id": "H004",
+      "blood_group": "A+",
+      "units_requested": 1,
+      "request_date": "2026-11-27",
+      "priority": "Urgent",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS006"
+      ]
+    },
+    "R008": {
+      "hospital_id": "H005",
+      "blood_group": "B+",
+      "units_requested": 1,
+      "request_date": "2026-11-29",
+      "priority": "Urgent",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS007"
+      ]
+    },
+    "R009": {
+      "hospital_id": "H004",
+      "blood_group": "A+",
+      "units_requested": 2,
+      "request_date": "2026-10-29",
+      "priority": "Urgent",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS003"
+      ]
+    },
+    "R010": {
+      "hospital_id": "H006",
+      "blood_group": "O+",
+      "units_requested": 3,
+      "request_date": "2026-12-16",
+      "priority": "Routine",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS010"
+      ]
+    },
+    "R011": {
+      "hospital_id": "H001",
+      "blood_group": "O+",
+      "units_requested": 3,
+      "request_date": "2026-12-05",
+      "priority": "Emergency",
+      "issued_units": 1,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS008"
+      ]
+    },
+    "R012": {
+      "hospital_id": "H002",
+      "blood_group": "A+",
+      "units_requested": 4,
+      "request_date": "2026-11-19",
+      "priority": "Emergency",
+      "issued_units": 2,
+      "reserved_unit_ids": [],
+      "issue_ids": [
+        "IS005"
+      ]
+    }
+  },
+  "issues": {
+    "IS001": {
+      "request_id": "R003",
+      "hospital_id": "H005",
+      "blood_group": "A+",
+      "unit_ids": [
+        "U0061"
+      ],
+      "issue_date": "2026-10-31",
+      "staff_id": "S04"
+    },
+    "IS002": {
+      "request_id": "R004",
+      "hospital_id": "H005",
+      "blood_group": "O+",
+      "unit_ids": [
+        "U0030"
+      ],
+      "issue_date": "2026-10-30",
+      "staff_id": "S02"
+    },
+    "IS003": {
+      "request_id": "R009",
+      "hospital_id": "H004",
+      "blood_group": "A+",
+      "unit_ids": [
+        "U0062"
+      ],
+      "issue_date": "2026-10-30",
+      "staff_id": "S03"
+    },
+    "IS004": {
+      "request_id": "R005",
+      "hospital_id": "H001",
+      "blood_group": "B+",
+      "unit_ids": [
+        "U0014"
+      ],
+      "issue_date": "2026-11-19",
+      "staff_id": "S04"
+    },
+    "IS005": {
+      "request_id": "R012",
+      "hospital_id": "H002",
+      "blood_group": "A+",
+      "unit_ids": [
+        "U0007",
+        "U0008"
+      ],
+      "issue_date": "2026-11-23",
+      "staff_id": "S04"
+    },
+    "IS006": {
+      "request_id": "R007",
+      "hospital_id": "H004",
+      "blood_group": "A+",
+      "unit_ids": [
+        "U0024"
+      ],
+      "issue_date": "2026-11-30",
+      "staff_id": "S02"
+    },
+    "IS007": {
+      "request_id": "R008",
+      "hospital_id": "H005",
+      "blood_group": "B+",
+      "unit_ids": [
+        "U0015"
+      ],
+      "issue_date": "2026-12-01",
+      "staff_id": "S03"
+    },
+    "IS008": {
+      "request_id": "R011",
+      "hospital_id": "H001",
+      "blood_group": "O+",
+      "unit_ids": [
+        "U0025"
+      ],
+      "issue_date": "2026-12-08",
+      "staff_id": "S03"
+    },
+    "IS009": {
+      "request_id": "R006",
+      "hospital_id": "H005",
+      "blood_group": "AB+",
+      "unit_ids": [
+        "U0022"
+      ],
+      "issue_date": "2026-12-16",
+      "staff_id": "S03"
+    },
+    "IS010": {
+      "request_id": "R010",
+      "hospital_id": "H006",
+      "blood_group": "O+",
+      "unit_ids": [
+        "U0001"
+      ],
+      "issue_date": "2026-12-20",
+      "staff_id": "S01"
+    }
+  }
+}
